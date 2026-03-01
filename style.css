@@ -1,0 +1,89 @@
+* {
+    /* reset styles here */
+    margin: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(lightgrey, white);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 20px;
+}
+
+.logo {
+    color: royalblue;
+    font-size: 24px;
+    font-weight: bold;
+    margin-right: auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    text-align: right;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+}
+
+.get-started {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #333;
+}
+
+.par {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.contact-cards div {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-cards img {
+    display: block;
+    margin: 0 auto;
+    height: 150px;
+    object-fit: contain;
+    object-position: center bottom;
+}
+
+.contact-cards h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.contact-cards p {
+    margin: 0;
+}
