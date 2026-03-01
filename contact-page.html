@@ -9,7 +9,15 @@
   <body>
     <nav class="navbar">
       <div class="logo">Prezi</div>
-      <ul>
+
+      <!-- Burger button (only visible on mobile) -->
+       <button class="burger-menu" id="burger">
+         <span></span>
+         <span></span>
+         <span></span>
+       </button>
+
+      <ul id="nav-menu">
         <li>
           <a href="#"> Products <span class="arrow">▼</span> </a>
           <div class="dropdown-menu">
@@ -43,23 +51,24 @@
       <h1>Get in touch</h1>
       <p class="par">We're happy to hear from you. What's on your mind?</p>
     </section>
+
     <section class="contact-cards">
-      <div>
+      <a href="#" class="card">
         <img src="img/email.png" alt="Email Icon" width="150" height="auto" />
         <h3>Contact support</h3>
         <p>Help with subscriptions and presentations</p>
-      </div>
-      <div>
+      </a>
+      <a href="#" class="card">
         <img src="img/brain.png" alt="Brain Icon" width="150" height="auto" />
         <h3>Ask the community</h3>
         <p>Quick answers from us or an expert</p>
-      </div>
-      <div>
+      </a>
+      <a href="#" class="card">
         <img src="img/phone.png" alt="Phone Icon" width="150" height="auto" />
         <h3>Contact sales</h3>
         <p>Information on team licences</p>
-      </div>
-      <div>
+      </a>
+      <a href="#" class="card">
         <img
           src="img/suitcase.png"
           alt="Suitcase Icon"
@@ -68,8 +77,8 @@
         />
         <h3>Partnerships</h3>
         <p>For collaborations, integrations, and business</p>
-      </div>
-      <div>
+      </a>
+      <a href="#" class="card">
         <img
           src="img/megaphone.png"
           alt="Megaphone Icon"
@@ -78,12 +87,12 @@
         />
         <h3>Report abuse</h3>
         <p>Copyright, trademark, or privacy concerns</p>
-      </div>
-      <div>
+      </a>
+      <a href="#" class="card">
         <img src="img/paper.png" alt="Paper Icon" width="150" height="auto" />
         <h3>Press inquiries</h3>
         <p>For media related requests</p>
-      </div>
+      </a>
     </section>
     <script src="script.js"></script>
   </body>
